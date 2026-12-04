@@ -1,8 +1,8 @@
 # Vela Drift — Chart of the Hollow Stars
 
-![make.fun bounty](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)
-![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/abitaceng2221-cmyk/best-space-exploration-game-20261204-1200/rank.svg)
-![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/abitaceng2221-cmyk/best-space-exploration-game-20261204-1200/reward.svg)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/abitaceng2221-cmyk/best-space-exploration-game-20261204-1200/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/abitaceng2221-cmyk/best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A complete, original space exploration game that runs offline in a desktop
 browser from static files. Pilot the survey ship *Vela* across a seeded star
@@ -11,8 +11,7 @@ reveal their wonders, land and drive a rover over alien surfaces to gather
 samples, spend minerals at stations, choose upgrades as discoveries pile up,
 and bring the chart home before fuel, oxygen or hull run out.
 
-Entry for the make.fun bounty:
-https://make.fun/bounty/best-space-exploration-game-20261204-1200
+Entry for the [make.fun bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
 ## Objective
 
